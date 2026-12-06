@@ -376,7 +376,7 @@ First stable release of `@arshad-shah/swift-chart`.
 - **Tooltip**: safe-by-default `Tooltip.showStructured(x, y, content)` for
   rich content (title, rows, footer). The legacy `tooltip.show(text)` is
   treated as plain text.
-- **Documentation site** at <https://swiftchart.arshadshah.com> with
+- **Documentation site** at <https://docs.arshadshah.com/swiftchart/> with
   guides, live previews, and a complete TypeDoc API reference for both
   the core and React entry points.
 - **Tooling**: ESLint flat config, `publint`, `arethetypeswrong`,

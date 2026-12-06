@@ -9,7 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7+-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
-📖 **[Full documentation, live previews, and API reference →](https://swiftchart.arshadshah.com)**
+📖 **[Full documentation, live previews, and API reference →](https://docs.arshadshah.com/swiftchart/)**
 
 ```bash
 npm install @arshad-shah/swift-chart
@@ -175,7 +175,7 @@ function Dashboard() {
   </tbody>
 </table>
 
-Each chart has its own **[catalogue page](https://swiftchart.arshadshah.com/charts/line/)** with a live preview, full prop list, and code samples for both vanilla and React.
+Each chart has its own **[catalogue page](https://docs.arshadshah.com/swiftchart/charts/line/)** with a live preview, full prop list, and code samples for both vanilla and React.
 
 ## Schema-agnostic data
 
@@ -202,7 +202,7 @@ chart.setData([], {
 });
 ```
 
-See **[Data mapping →](https://swiftchart.arshadshah.com/guides/data-mapping/)** for the full resolver, including `colorField` / `colorMap` for per-datum colours.
+See **[Data mapping →](https://docs.arshadshah.com/swiftchart/guides/data-mapping/)** for the full resolver, including `colorField` / `colorMap` for per-datum colours.
 
 ## Themes
 
@@ -228,7 +228,7 @@ addTheme('neon', {
 
 `addTheme` is also re-exported from `@arshad-shah/swift-chart/react` so React-only consumers can register without importing the core entry.
 
-Tooltip colours derive from the active theme automatically (light themes get a light tooltip). See **[Theming →](https://swiftchart.arshadshah.com/guides/theming/)**.
+Tooltip colours derive from the active theme automatically (light themes get a light tooltip). See **[Theming →](https://docs.arshadshah.com/swiftchart/guides/theming/)**.
 
 ## React refs and imperative control
 
@@ -266,11 +266,11 @@ Every chart's `onClick` (and the React `onPointClick` prop) receives a `ChartCli
 />
 ```
 
-Tap-to-click on touch devices and Enter/Space/Arrow-key activation on focused interactive charts both fire the same handler — see **[Click events →](https://swiftchart.arshadshah.com/guides/click-events/)** and **[Accessibility →](https://swiftchart.arshadshah.com/guides/accessibility/)**.
+Tap-to-click on touch devices and Enter/Space/Arrow-key activation on focused interactive charts both fire the same handler — see **[Click events →](https://docs.arshadshah.com/swiftchart/guides/click-events/)** and **[Accessibility →](https://docs.arshadshah.com/swiftchart/guides/accessibility/)**.
 
 ## Configuration
 
-All charts accept these base options (chart-specific options are documented in each [catalogue page](https://swiftchart.arshadshah.com/charts/line/)):
+All charts accept these base options (chart-specific options are documented in each [catalogue page](https://docs.arshadshah.com/swiftchart/charts/line/)):
 
 ```ts
 interface BaseChartConfig {
