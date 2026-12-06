@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.2
+
+### Patch Changes
+
+- [#79](https://github.com/arshad-shah/swiftchart/pull/79) [`e28dddf`](https://github.com/arshad-shah/swiftchart/commit/e28dddf98138acb74fab54074b4e3b2fe31c51d9) Thanks [@arshad-shah](https://github.com/arshad-shah)! - Documentation moved to https://docs.arshadshah.com/swiftchart/. The package `homepage` and the README links point there.
+
 ## 1.3.1
 
 ### Patch Changes

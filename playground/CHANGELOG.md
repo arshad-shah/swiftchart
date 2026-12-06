@@ -1,5 +1,12 @@
 # swiftchart-playground
 
+## 0.0.6
+
+### Patch Changes
+
+- Updated dependencies [[`e28dddf`](https://github.com/arshad-shah/swiftchart/commit/e28dddf98138acb74fab54074b4e3b2fe31c51d9)]:
+  - @arshad-shah/swift-chart@1.3.2
+
 ## 0.0.5
 
 ### Patch Changes
