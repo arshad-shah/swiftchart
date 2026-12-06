@@ -16,7 +16,7 @@ pnpm typecheck                              # tsc --noEmit
 pnpm lint                                   # eslint flat config
 pnpm test                                   # vitest run (jsdom + canvas mock)
 pnpm build                                  # tsup -> dist/esm and dist/cjs
-pnpm --filter swiftchart-docs dev           # docs site at http://localhost:4321
+pnpm --filter swiftchart-docs build         # API reference for the docs repo
 ```
 
 A single `pnpm validate` runs typecheck, lint, tests, build, publint, attw,
@@ -33,7 +33,7 @@ src/
   utils/       helpers (niceScale, arrayMin/Max, escapeHtml, hexToRgba)
   types/       all public TypeScript surface
 tests/         vitest specs grouped by module
-docs/          Astro Starlight documentation site
+docs/          API reference generator for docs.arshadshah.com/swiftchart (not deployed)
 ```
 
 ## Coding rules
@@ -95,13 +95,16 @@ open a discussion explaining why the budget should move.
 
 For any user-visible change:
 
-1. Update or add a page under `docs/src/content/docs/`.
+1. Update or add a page in the [arshad-shah/docs](https://github.com/arshad-shah/docs)
+   repo (`src/content/docs/swiftchart/`), which publishes
+   https://docs.arshadshah.com/swiftchart/. The API reference there is
+   generated from this repo's JSDoc.
 2. Update or add a JSDoc `@example` block on the relevant exported type or
    class.
 3. Add an entry to `CHANGELOG.md` under `[Unreleased]`.
 
-The docs site builds from the same workspace, so a single `pnpm install`
-sets you up for both library and docs work.
+The API reference generator (`docs/`) builds from the same workspace, so a
+single `pnpm install` sets you up for both.
 
 ## Sending a PR
 

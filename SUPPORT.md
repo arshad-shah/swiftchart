@@ -4,7 +4,7 @@ Need help with SwiftChart? Pick the channel that matches your question.
 
 ## Documentation
 
-The full documentation site is at <https://swiftchart.arshadshah.com>:
+The full documentation site is at <https://docs.arshadshah.com/swiftchart/>:
 
 - **Getting started** for installation and quickstart.
 - **Guides** for data mapping, theming, animations, responsive behaviour,

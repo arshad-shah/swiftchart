@@ -169,7 +169,7 @@ export function App() {
   return (
     <>
       <header>
-        <a className="brand" href="https://swiftchart.arshadshah.com" target="_blank" rel="noreferrer">
+        <a className="brand" href="https://docs.arshadshah.com/swiftchart/" target="_blank" rel="noreferrer">
           <svg
             className="brand-mark"
             xmlns="http://www.w3.org/2000/svg"
